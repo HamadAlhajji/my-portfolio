@@ -1,286 +1,165 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html dir="ltr" lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamad Al Hajji | Cybersecurity Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <!-- Chart.js Library for Log Dashboard -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hamad Al Hajji | Cybersecurity &amp; DFIR</title>
+<link href="style.css" rel="stylesheet"/>
+<!-- Font Awesome for Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&amp;family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Chart.js Library for Log Dashboard -->
+
+<meta content="Hamad Al Hajji — cybersecurity graduate focused on digital forensics, incident response, SOC operations and detection engineering." name="description"/></head>
 <body>
 <!-- Cyber Security Intro Loader -->
-<div id="cyber-loader">
-    <div class="loader-terminal">
-        <div class="terminal-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="terminal-title">hmd_sec_boot.sh</span>
-        </div>
-        <div class="terminal-body">
-            <p class="line">[+] Initializing HMD.Sec Environment...</p>
-            <p class="line">[+] Checking System Integrity... <span class="status-ok">OK</span></p>
-            <p class="line">[+] Loading DFIR Modules & SIEM Configs...</p>
-            <p class="line">[+] Authentication Verified: Welcome Hamad Al Hajji</p>
-            <p class="line blink-line">> ACCESS GRANTED_</p>
-        </div>
-    </div>
+
+<!-- Header / Navigation -->
+<header>
+<div class="container nav-container">
+<div class="logo">
+<i class="fa-solid fa-fingerprint logo-icon"></i>
+<span>HMD<span class="highlight">.Sec</span></span>
 </div>
-    <!-- Header / Navigation -->
-    <header>
-        <div class="container nav-container">
-            <div class="logo">
-                <i class="fa-solid fa-fingerprint logo-icon"></i>
-                <span>HMD<span class="highlight">.Sec</span></span>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects & Tools</a></li>
-                    <li><a href="#dashboard">Log Dashboard</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="badge"><i class="fa-solid fa-code"></i> Cybersecurity Specialist | SOC & DFIR</div>
-            <h1>Hi, I'm <span class="highlight">Hamad Al Hajji</span></h1>
-            <p>Ambitious Cybersecurity specialist with hands-on experience in Incident Response, SIEM management, Application Security, and Forensic Automation.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-terminal"></i> View My Projects</a>
-                <a href="Cybersecurity Hamad.pdf" download class="btn btn-secondary"><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title"><i class="fa-solid fa-user-ninja"></i> About Me</h2>
-            <div class="about-card">
-                <p>
-                    I am an Information Technology graduate (Cybersecurity Track) from Arab East Colleges, based in Riyadh, Saudi Arabia. I specialize in incident response, managing SIEM systems, analyzing network logs, and automating forensic artifact collection. I am passionate about securing organizational assets and contributing to effective SOC teams.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section bg-alt">
-        <div class="container">
-            <h2 class="section-title"><i class="fa-solid fa-microchip"></i> Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="fa-brands fa-python skill-icon"></i>
-                    <h3>Python & Bash</h3>
-                    <p>Automating DFIR tools, forensic scripting, and log analysis.</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fa-solid fa-chart-line skill-icon"></i>
-                    <h3>SIEM & Splunk</h3>
-                    <p>Log monitoring, custom SPL queries, and detection rule creation.</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fa-solid fa-network-wired skill-icon"></i>
-                    <h3>Wireshark & Traffic</h3>
-                    <p>Network log analysis, packet capture, and protocol inspection.</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fa-brands fa-linux skill-icon"></i>
-                    <h3>Linux & Windows</h3>
-                    <p>OS forensic artifact collection, triage, and system hardening.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience</h2>
-            <div class="about-card">
-                <h3>Application Security & QA Tester</h3>
-                <p style="color: var(--accent); font-size: 0.95rem; margin-bottom: 10px;">National Housing Company (NHC) - Waed Program | Jul 2025 – Dec 2025</p>
-                <ul style="margin-left: 20px; color: var(--text-muted);">
-                    <li>Evaluated security and data privacy issues within the Ejar platform; delivered technical remediation reports.</li>
-                    <li>Audited Sallem platform interfaces and discovered a critical Unrestricted File Upload vulnerability.</li>
-                    <li>Identified and documented UI/UX flaws, theme-switching issues, and pop-up logic flaws.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects / Tools Section -->
-    <section id="projects" class="section bg-alt">
-        <div class="container">
-            <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Projects & Automation Tools</h2>
-            <div class="projects-grid">
-                
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fa-solid fa-folder-open folder-icon"></i>
-                        <a href="https://github.com/HamadAlhajji" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <h3>DFIR-Auto | Remote Forensic Tool</h3>
-                    <p>Automated tool developed in Python to capture volatile RAM and extract remote Windows event logs securely with SHA-256 integrity verification.</p>
-                    <div class="tags">
-                        <span>Python</span>
-                        <span>DFIR</span>
-                        <span>SHA-256</span>
-                        <span>Windows Forensic</span>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fa-solid fa-folder-open folder-icon"></i>
-                        <a href="https://github.com/HamadAlhajji" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <h3>Linux Incident Response Framework</h3>
-                    <p>Bash automation script designed to collect and analyze 5 critical categories of Linux host artifacts while detecting anti-forensics history wiping.</p>
-                    <div class="tags">
-                        <span>Bash</span>
-                        <span>Linux</span>
-                        <span>Incident Response</span>
-                        <span>Anti-Forensics</span>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <i class="fa-solid fa-folder-open folder-icon"></i>
-                    </div>
-                    <h3>Splunk SIEM Detection Lab</h3>
-                    <p>Hands-on SIEM lab on Kali Linux simulating Brute Force attacks and utilizing custom SPL queries to isolate malicious source IPs.</p>
-                    <div class="tags">
-                        <span>Splunk</span>
-                        <span>SIEM</span>
-                        <span>SPL Queries</span>
-                        <span>Kali Linux</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Log Analysis Dashboard (Mini SIEM) -->
-    <section id="dashboard" class="section">
-        <div class="container">
-            <h2 class="section-title"><i class="fa-solid fa-chart-pie"></i> Mini SIEM Log Analysis Dashboard</h2>
-            <p style="color: var(--text-muted); margin-bottom: 25px;">Live security event analysis, threat classification, and interactive event stream monitoring.</p>
-
-            <!-- Dynamic Metrics Cards -->
-            <div class="dash-stats-grid">
-                <div class="dash-stat-card">
-                    <span class="dash-stat-label">Total Events Streamed</span>
-                    <h3 id="stat-total" class="dash-stat-val text-blue">0</h3>
-                </div>
-                <div class="dash-stat-card">
-                    <span class="dash-stat-label">Critical / High Threats</span>
-                    <h3 id="stat-critical" class="dash-stat-val text-red">0</h3>
-                </div>
-                <div class="dash-stat-card">
-                    <span class="dash-stat-label">Blocked Malicious Actions</span>
-                    <h3 id="stat-blocked" class="dash-stat-val text-green">0</h3>
-                </div>
-            </div>
-
-            <!-- Charts Grid -->
-            <div class="dash-charts-grid">
-                <div class="dash-card">
-                    <h3 style="font-size: 1.1rem; margin-bottom: 15px;"><i class="fa-solid fa-shield-virus"></i> Severity Breakdown</h3>
-                    <canvas id="severityChart"></canvas>
-                </div>
-                <div class="dash-card">
-                    <h3 style="font-size: 1.1rem; margin-bottom: 15px;"><i class="fa-solid fa-bug"></i> Detected Attack Vectors</h3>
-                    <canvas id="attackTypeChart"></canvas>
-                </div>
-            </div>
-
-            <!-- Interactive Log Table Stream with Quick Search & Filter -->
-            <div class="dash-card" style="overflow-x: auto;">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-bottom: 15px;">
-                    <h3 style="font-size: 1.1rem; font-family: 'Fira Code', monospace;"><i class="fa-solid fa-list-check"></i> Security Event Logs Stream</h3>
-                    
-                    <!-- Search & Filter Controls -->
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap; width: 100%; max-width: 500px;">
-                        <input type="text" id="logSearchInput" placeholder="Search IP, Event, Port, Action..." style="flex: 2; padding: 8px 12px; background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-main); border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.85rem;">
-                        
-                        <select id="severityFilter" style="flex: 1; padding: 8px 12px; background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-main); border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.85rem;">
-                            <option value="ALL">All Severities</option>
-                            <option value="Critical">Critical</option>
-                            <option value="High">High</option>
-                            <option value="Medium">Medium</option>
-                            <option value="Low">Low</option>
-                        </select>
-                    </div>
-                </div>
-
-                <table class="dash-log-table">
-                    <thead>
-                        <tr>
-                            <th>Timestamp</th>
-                            <th>Source IP</th>
-                            <th>Target Port</th>
-                            <th>Event Type</th>
-                            <th>Severity</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody id="logTableBody">
-                        <!-- Loaded dynamically via script.js -->
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section bg-alt">
-        <div class="container contact-content">
-            <h2 class="section-title"><i class="fa-solid fa-paper-plane"></i> Get In Touch</h2>
-            <p>I am open to cybersecurity roles, relocation, and collaborative opportunities.</p>
-            <div class="social-links">
-                <a href="https://github.com/HamadAlhajji" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-                <a href="https://linkedin.com/in/hamad-alhajji" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                <a href="mailto:my6643113@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Event Detail Modal -->
-    <div id="logModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:10000; justify-content:center; align-items:center;">
-        <div style="background:var(--bg-card); border:1px solid var(--accent); width:90%; max-width:550px; border-radius:10px; padding:25px; box-shadow:0 0 20px rgba(16,185,129,0.3); font-family:'Fira Code', monospace;">
-            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:15px;">
-                <h3 style="color:var(--accent); font-size:1.1rem;"><i class="fa-solid fa-magnifying-glass-chart"></i> Incident Artifact Details</h3>
-                <span id="closeModal" style="cursor:pointer; color:var(--text-muted); font-size:1.4rem;">&times;</span>
-            </div>
-            <div id="modalContent" style="color:var(--text-main); font-size:0.9rem; line-height:1.8;">
-                <!-- Dynamic Details -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <p>Designed & Developed by Hamad Al Hajji &copy; 2026</p>
-    </footer>
-
-    <script src="script.js"></script>
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects &amp; Tools</a></li>
+<li><a href="#dashboard">Log Dashboard</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="hero">
+<div class="container hero-content"><div class="hero-kicker">HMD.SEC / PERSONAL PORTFOLIO</div><h1>Hamad Al Hajji<span class="hero-period">.</span></h1><h2>Cybersecurity &amp; Digital Forensics</h2><p>IT graduate focused on DFIR, security operations and forensic automation. Building practical tools for digital investigations and threat detection.</p><div class="hero-btns"><a class="btn btn-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" download="" href="Hamad.CV.pdf">Download CV ↓</a></div><div class="hero-meta">Saudi Arabia · Open to SOC, junior DFIR and cybersecurity roles · Ready to relocate</div></div>
+</section>
+<!-- About Section -->
+<section class="section" id="about">
+<div class="container">
+<h2 class="section-title"><i class="fa-solid fa-user-ninja"></i> About Me</h2>
+<div class="about-card"><p>I am an Information Technology graduate (Cybersecurity Track) from Arab East Colleges. I completed the Cybercrime &amp; Advanced Digital Forensics Bootcamp at Tuwaiq Academy and the Waed Graduate Development Program at NHC.</p><p>My interests include digital evidence analysis, incident response, detection engineering and AI-assisted investigations. I enjoy developing practical tools, from custom Wazuh rules to forensic automation and integrated maritime security platforms.</p><div class="education-line"><strong>Education</strong><span>Bachelor of Information Technology (Cybersecurity Track) · Arab East Colleges · 2026</span></div></div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="section bg-alt" id="skills">
+<div class="container">
+<h2 class="section-title"><i class="fa-solid fa-microchip"></i> Technical Skills</h2>
+<div class="skills-grid"><article class="skill-card"><h3>Digital Forensics</h3><p>Computer, mobile and network forensics; memory analysis, evidence acquisition and chain of custody.</p></article><article class="skill-card"><h3>Security Operations</h3><p>Wazuh SIEM, custom detection rules, log analysis, threat detection and incident response.</p></article><article class="skill-card"><h3>Forensic Automation</h3><p>Python, Bash, SHA-256 evidence hashing and automated artifact collection.</p></article><article class="skill-card"><h3>Tools &amp; Platforms</h3><p>Volatility, FTK Imager, Wireshark, Windows, Linux and ThingsBoard.</p></article><article class="skill-card"><h3>Threat Analysis</h3><p>Cyber threat intelligence, malware analysis and cryptocurrency forensics.</p></article><article class="skill-card"><h3>AI &amp; Applied Security</h3><p>Local AI agents for DFIR, maritime security and smart city cybersecurity.</p></article></div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="section" id="experience">
+<div class="container">
+<h2 class="section-title">Professional experience &amp; training</h2>
+<div class="about-card"><div class="experience-entry"><div class="entry-meta">20 Sep 2026 – 10 Dec 2026 · Professional training</div><h3>Cybercrime &amp; Advanced Digital Forensics Trainee</h3><p class="organization">Tuwaiq Academy</p><ul><li>Applied evidence acquisition, memory and system artifact analysis using Volatility and FTK Imager, with emphasis on evidence integrity and chain of custody.</li><li>Covered cybercrime law, computer, mobile and network forensics, incident response, CTI, malware analysis, smart city cybersecurity and cryptocurrency forensics.</li><li>Developed practical forensic automation and custom Wazuh detection rules.</li></ul><p class="recognition"><i aria-hidden="true" class="fa-solid fa-award"></i> Recognized as an outstanding trainee at Tuwaiq Academy.</p></div><div class="experience-entry"><div class="entry-meta">Jul 2025 – Dec 2025 · Graduate development program</div><h3>Graduate Development Program Trainee – Waed</h3><p class="organization">National Housing Company (NHC)</p><ul><li>Evaluated four security and data privacy issues in the Ejar platform and delivered technical reports with remediation recommendations.</li><li>Identified an unrestricted file upload vulnerability in the Sallem platform and documented UI/UX issues involving theme switching and pop-ups.</li></ul></div></div>
+</div>
+</section>
+<!-- Projects / Tools Section -->
+<section class="section bg-alt" id="projects">
+<div class="container">
+<h2 class="section-title">Selected projects &amp; labs</h2>
+<div class="projects-grid"><article class="project-card featured-project"><div class="project-index"><span>01 / Team project</span></div><h3>MOWJ &amp; ATHAR</h3><div class="project-subtitle">Maritime cybersecurity &amp; DFIR platform</div><p>Co-developed an integrated platform for maritime threat detection and digital forensic investigations, combining AIS and SAR data, anomaly detection, incident investigation workflows, evidence management and chain of custody.</p><div class="tags"><span>AIS / SAR</span><span>DFIR</span><span>Anomaly detection</span><span>Evidence management</span></div></article><article class="project-card featured-project"><div class="project-index"><span>02 / Team project</span></div><h3>Agentigator</h3><div class="project-subtitle">Local AI agent for DFIR</div><p>Co-developed a locally running AI agent that assists SSH investigations and USB data exfiltration cases, with scope for future expansion.</p><div class="tags"><span>Local AI</span><span>SSH</span><span>USB</span><span>DFIR</span></div></article><article class="project-card"><div class="project-index"><span>03 / Personal lab</span></div><h3>Wazuh SIEM</h3><div class="project-subtitle">Personal security monitoring lab</div><p>Built a personal Wazuh environment and authored custom detection rules for security monitoring.</p><div class="tags"><span>Wazuh</span><span>SIEM</span><span>Detection engineering</span></div></article><article class="project-card"><div class="project-index"><span>04 / Automation tool</span></div><h3>DFIR-Auto</h3><div class="project-subtitle">Remote evidence collection automation</div><p>Automated volatile RAM collection and remote Windows event log extraction with SHA-256 hashing to support evidence integrity.</p><div class="tags"><span>Python</span><span>Windows</span><span>SHA-256</span></div><a class="project-link" href="https://github.com/HamadAlhajji/DFIR-Auto" rel="noopener noreferrer" target="_blank">View repository ↗</a></article><article class="project-card"><div class="project-index"><span>05 / Automation tool</span></div><h3>Linux Incident Response</h3><div class="project-subtitle">Forensic automation framework</div><p>Developed a Bash triage framework collecting five categories of Linux artifacts, detecting history wiping and generating 24-hour activity timelines and reports.</p><div class="tags"><span>Bash</span><span>Linux</span><span>Incident response</span></div><a class="project-link" href="https://github.com/HamadAlhajji/Linux-Incident-Response-Forensic-Automation-Framework" rel="noopener noreferrer" target="_blank">View repository ↗</a></article><article class="project-card"><div class="project-index"><span>06 / Applied project</span></div><h3>Smart City</h3><div class="project-subtitle">IoT air quality dashboard</div><p>Developed a ThingsBoard dashboard to visualize air quality sensor data and monitor alerts.</p><div class="tags"><span>IoT</span><span>ThingsBoard</span><span>Monitoring</span></div></article><article class="project-card"><div class="project-index"><span>07 / Virtual lab</span></div><h3>Malware Analysis</h3><div class="project-subtitle">Dedicated virtual lab</div><p>Configured a dedicated virtual machine for malware analysis and investigation practice.</p><div class="tags"><span>Malware analysis</span><span>Virtualization</span></div></article><article class="project-card"><div class="project-index"><span>08 / Virtual lab</span></div><h3>Mobile Forensics</h3><div class="project-subtitle">Dedicated virtual lab</div><p>Configured a dedicated virtual machine for mobile device forensic examination practice.</p><div class="tags"><span>Mobile forensics</span><span>Digital evidence</span></div></article><article class="project-card"><div class="project-index"><span>09 / Personal lab</span></div><h3>Splunk SIEM</h3><div class="project-subtitle">Detection lab</div><p>Hands-on SIEM lab on Kali Linux simulating brute-force attacks and using custom SPL queries to isolate source IPs.</p><div class="tags"><span>Splunk</span><span>SPL</span><span>Kali Linux</span></div></article></div>
+</div>
+</section>
+<!-- Interactive Log Analysis Dashboard (Mini SIEM) -->
+<section class="section" id="dashboard">
+<div class="container">
+<h2 class="section-title">Security event analysis demo</h2>
+<p style="color: var(--text-muted); margin-bottom: 25px;">Interactive Mini SIEM demonstration using sample security events, not a live security feed. Filter events and inspect example incident details.</p>
+<!-- Dynamic Metrics Cards -->
+<div class="dash-stats-grid">
+<div class="dash-stat-card">
+<span class="dash-stat-label">Sample events</span>
+<h3 class="dash-stat-val text-blue" id="stat-total">0</h3>
+</div>
+<div class="dash-stat-card">
+<span class="dash-stat-label">Critical / high events</span>
+<h3 class="dash-stat-val text-red" id="stat-critical">0</h3>
+</div>
+<div class="dash-stat-card">
+<span class="dash-stat-label">Events marked blocked</span>
+<h3 class="dash-stat-val text-green" id="stat-blocked">0</h3>
+</div>
+</div>
+<!-- Charts Grid -->
+<div class="dash-charts-grid">
+<div class="dash-card">
+<h3 style="font-size: 1.1rem; margin-bottom: 15px;">Severity breakdown</h3>
+<div class="bar-chart" id="severityChart"></div>
+</div>
+<div class="dash-card">
+<h3 style="font-size: 1.1rem; margin-bottom: 15px;">Sample attack types</h3>
+<div class="bar-chart" id="attackTypeChart"></div>
+</div>
+</div>
+<!-- Interactive Log Table Stream with Quick Search & Filter -->
+<div class="dash-card" style="overflow-x: auto;">
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; margin-bottom: 15px;">
+<h3 style="font-size: 1.1rem; font-family: 'Fira Code', monospace;">Security event records</h3>
+<!-- Search & Filter Controls -->
+<div style="display: flex; gap: 10px; flex-wrap: wrap; width: 100%; max-width: 500px;">
+<input aria-label="Search security events" id="logSearchInput" placeholder="Search IP, Event, Port, Action..." style="flex: 2; padding: 8px 12px; background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-main); border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.85rem;" type="text"/>
+<select aria-label="Filter severity" id="severityFilter" style="flex: 1; padding: 8px 12px; background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-main); border-radius: 6px; font-family: 'Fira Code', monospace; font-size: 0.85rem;">
+<option value="ALL">All Severities</option>
+<option value="Critical">Critical</option>
+<option value="High">High</option>
+<option value="Medium">Medium</option>
+<option value="Low">Low</option>
+</select>
+</div>
+</div>
+<table class="dash-log-table">
+<thead>
+<tr>
+<th>Timestamp</th>
+<th>Source IP</th>
+<th>Target Port</th>
+<th>Event Type</th>
+<th>Severity</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="logTableBody">
+<!-- Loaded dynamically via script.js -->
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="section bg-alt" id="contact">
+<div class="container contact-content">
+<h2 class="section-title"><i class="fa-solid fa-paper-plane"></i> Get In Touch</h2>
+<p>Open to entry-level SOC, digital forensics, incident response and cybersecurity opportunities across Saudi Arabia.</p>
+<div class="social-links">
+<a href="https://github.com/HamadAlhajji" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+<a href="https://linkedin.com/in/hamad-alhajji" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+<a href="mailto:my6643113@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+</div>
+</div>
+</section>
+<!-- Event Detail Modal -->
+<div aria-label="Sample incident details" aria-modal="true" id="logModal" role="dialog" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:10000; justify-content:center; align-items:center;">
+<div style="background:var(--bg-card); border:1px solid var(--accent); width:90%; max-width:550px; border-radius:10px; padding:25px; box-shadow:0 0 20px rgba(16,185,129,0.3); font-family:'Fira Code', monospace;">
+<div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:15px;">
+<h3 style="color:var(--accent); font-size:1.1rem;"><i class="fa-solid fa-magnifying-glass-chart"></i> Incident Artifact Details</h3>
+<button aria-label="Close event details" id="closeModal" style="cursor:pointer; color:var(--text-muted); font-size:1.4rem;" type="button">×</button>
+</div>
+<div id="modalContent" style="color:var(--text-main); font-size:0.9rem; line-height:1.8;">
+<!-- Dynamic Details -->
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer>
+<p>HMD.Sec · Hamad Al Hajji © 2026</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2026-08-27 10:14:02",
+    "source_ip": "192.168.1.105",
+    "dest_port": 22,
+    "event_type": "SSH Brute Force",
+    "severity": "High",
+    "action": "Blocked",
+    "user": "root",
+    "details": "Multiple failed SSH authentication attempts detected within 10 seconds. Automated IP ban triggered.",
+    "remediation": "Block IP permanently via Firewall rules & enforce SSH Key Authentication."
+  },
+  {
+    "timestamp": "2026-08-27 10:15:11",
+    "source_ip": "10.0.0.42",
+    "dest_port": 80,
+    "event_type": "SQL Injection Attempt",
+    "severity": "Critical",
+    "action": "Blocked",
+    "user": "guest",
+    "details": "Payload containing 'UNION SELECT' detected in HTTP GET query parameter.",
+    "remediation": "Sanitize user inputs & implement Parameterized Queries (Prepared Statements)."
+  },
+  {
+    "timestamp": "2026-08-27 10:18:45",
+    "source_ip": "192.168.1.120",
+    "dest_port": 443,
+    "event_type": "Successful Login",
+    "severity": "Low",
+    "action": "Allowed",
+    "user": "h_alhajji",
+    "details": "Authorized user 'h_alhajji' logged in successfully via HTTPS.",
+    "remediation": "No remediation needed. Monitor for anomalous location logins."
+  },
+  {
+    "timestamp": "2026-08-27 10:22:00",
+    "source_ip": "192.0.2.45",
+    "dest_port": 8080,
+    "event_type": "Directory Traversal",
+    "severity": "Medium",
+    "action": "Blocked",
+    "user": "unknown",
+    "details": "Path traversal pattern ('../../etc/passwd') blocked by Web Application Firewall (WAF).",
+    "remediation": "Disable directory listing & configure proper web server permission access."
+  },
+  {
+    "timestamp": "2026-08-27 10:25:33",
+    "source_ip": "192.168.1.105",
+    "dest_port": 22,
+    "event_type": "SSH Brute Force",
+    "severity": "High",
+    "action": "Blocked",
+    "user": "admin",
+    "details": "Repeated login failure under account 'admin'.",
+    "remediation": "Disable root/admin remote logins over SSH."
+  },
+  {
+    "timestamp": "2026-08-27 10:30:12",
+    "source_ip": "198.51.100.5",
+    "dest_port": 443,
+    "event_type": "Port Scan Detected",
+    "severity": "Medium",
+    "action": "Logged",
+    "user": "N/A",
+    "details": "Sequential SYN packet scans targeting multiple open ports.",
+    "remediation": "Configure IDS/IPS rate-limiting rules for port scanning."
+  },
+  {
+    "timestamp": "2026-08-27 10:31:05",
+    "source_ip": "198.51.100.5",
+    "dest_port": 445,
+    "event_type": "SMB Exploit Attempt",
+    "severity": "Critical",
+    "action": "Blocked",
+    "user": "system",
+    "details": "EternalBlue (MS17-010) exploit signature matched during packet inspection.",
+    "remediation": "Disable SMBv1 network-wide and apply critical Windows patches."
+  },
+  {
+    "timestamp": "2026-08-27 10:35:40",
+    "source_ip": "10.0.0.15",
+    "dest_port": 443,
+    "event_type": "Successful Login",
+    "severity": "Low",
+    "action": "Allowed",
+    "user": "analyst_1",
+    "details": "Analyst session created successfully.",
+    "remediation": "Regular session timeout enforcement."
+  },
+  {
+    "timestamp": "2026-08-27 10:40:18",
+    "source_ip": "192.168.1.105",
+    "dest_port": 22,
+    "event_type": "SSH Brute Force",
+    "severity": "High",
+    "action": "Blocked",
+    "user": "root",
+    "details": "Sample event: SSH Brute Force.",
+    "remediation": "Review related events and validate the detection before taking action."
+  },
+  {
+    "timestamp": "2026-08-27 10:42:55",
+    "source_ip": "10.0.0.42",
+    "dest_port": 80,
+    "event_type": "XSS Payload Attack",
+    "severity": "Medium",
+    "action": "Blocked",
+    "user": "guest",
+    "details": "Sample event: XSS Payload Attack.",
+    "remediation": "Review related events and validate the detection before taking action."
+  }
+]
